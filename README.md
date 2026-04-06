@@ -21,3 +21,5 @@ Their is no link of api and home.html. Beacuse its no fronted for main.py ,the f
 
 This are the endpoints of api
 <img width="1816" height="680" alt="image" src="https://github.com/user-attachments/assets/a5919d63-8653-4f45-9a10-daffe9738c02" />
+### APP LINK
+https://hk-655e5f.netlify.app/
